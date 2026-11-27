@@ -1,0 +1,4 @@
+{
+  "zte": "| MODELO | USUÁRIO | SENHA |\n| :--- | :--- | :--- |\n| **Exemplo** | usuario | senha-de-exemplo |",
+  "padrao_netflex": "### Senhas padrão depois da configuração\n1. `senha-de-exemplo`"
+}
